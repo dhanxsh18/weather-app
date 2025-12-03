@@ -1,5 +1,5 @@
 import axios from 'axios';
-const BASE = import.meta.env.VITE_API_BASE || 'http://localhost:5000';
+const BASE = import.meta.env.VITE_API_BASE || 'https://cloud-matrix.onrender.com';
 
 export const API = axios.create({
   baseURL: BASE
